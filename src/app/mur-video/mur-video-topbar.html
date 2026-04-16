@@ -1,0 +1,37 @@
+<header class="mv-topbar">
+  <nav class="mv-topbar__nav" aria-label="Navigation mur vidéo">
+    <a
+      routerLink="/mur-video"
+      routerLinkActive="mv-topbar__link--active"
+      [routerLinkActiveOptions]="{ exact: true }"
+      class="mv-topbar__link"
+      >ACCUEIL</a>
+    <a
+      routerLink="/mur-video/smd"
+      routerLinkActive="mv-topbar__link--active"
+      [routerLinkActiveOptions]="{ exact: true }"
+      class="mv-topbar__link"
+      >SMD</a>
+    <a
+      routerLink="/mur-video/gob"
+      routerLinkActive="mv-topbar__link--active"
+      [routerLinkActiveOptions]="{ exact: true }"
+      class="mv-topbar__link"
+      >GOB</a>
+    <a
+      routerLink="/mur-video/cob"
+      routerLinkActive="mv-topbar__link--active"
+      [routerLinkActiveOptions]="{ exact: true }"
+      class="mv-topbar__link"
+      >COB</a>
+  </nav>
+  <a routerLink="/" class="mv-topbar__brand" aria-label="Accueil Ma Maison Connectée">
+    <img
+      src="/ma-maison-connectee-logo.png"
+      alt="Ma Maison Connectée — Bienvenue dans le monde intelligent"
+      class="mv-topbar__logo"
+      width="280"
+      height="84"
+    />
+  </a>
+</header>

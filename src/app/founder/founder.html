@@ -1,0 +1,58 @@
+<main class="founder">
+  <div class="founder__inner">
+    <div class="founder__media">
+      @if (!photoFailed()) {
+        <img
+          class="founder__img"
+          src="/images/josue-kobenan.jpg"
+          width="640"
+          height="800"
+          alt="Portrait de Josué Kobenan"
+          (error)="onPhotoError()"
+        />
+      } @else {
+        <div class="founder__placeholder" aria-hidden="true">
+          <svg class="founder__placeholder-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+            <circle cx="48" cy="36" r="18" stroke="currentColor" stroke-width="2" />
+            <path
+              d="M24 78c4-16 16-26 24-26s20 10 24 26"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <p class="founder__placeholder-title">Photo de Josué Kobenan</p>
+          <p class="founder__placeholder-hint">Ajoutez l’image dans <code>/public/images/josue-kobenan.jpg</code></p>
+        </div>
+      }
+    </div>
+
+    <div class="founder__copy">
+      <h1 class="founder__title">
+        <a class="founder__title-link" href="#">Josué KOBENAN</a>
+      </h1>
+      <p class="founder__role">Fondateur de Ma Maison Connectée CI</p>
+
+      <div class="founder__body">
+        <p>
+          <strong>Josué KOBENAN</strong>, jeune entrepreneur ivoirien, est le fondateur de
+          <strong>Ma Maison Connectée CI</strong>, une entreprise de domotique créée le <strong>8 juillet 2022</strong>
+          à Abidjan.
+        </p>
+        <p>
+          Sa vision : <strong>moderniser l’expérience résidentielle</strong> grâce à des technologies intelligentes qui
+          améliorent le confort, renforcent la sécurité et optimisent l’efficacité énergétique des habitations.
+        </p>
+        <p>
+          Polyvalente et orientée innovation, l’entreprise déploie des solutions sur mesure, adaptées aussi bien aux
+          maisons en construction qu’aux logements déjà habités. Qu’il s’agisse d’une maison économe, sécurisée ou
+          totalement automatisée, chaque projet est personnalisé selon les besoins du client.
+        </p>
+        <p>
+          <strong>Ma Maison Connectée CI</strong> fait converger technologie, bien-être et simplicité pour imaginer le
+          futur du foyer connecté.
+        </p>
+      </div>
+    </div>
+  </div>
+</main>

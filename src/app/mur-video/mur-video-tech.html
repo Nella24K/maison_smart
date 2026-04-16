@@ -1,0 +1,29 @@
+<div class="mv-page">
+  <app-mur-video-topbar />
+
+  @if (content(); as tech) {
+    <main class="mv-tech">
+      <section class="mv-tech__intro" [attr.aria-labelledby]="'mv-tech-title-' + tech.id">
+        <p class="mv-tech__eyebrow">Technologie</p>
+        <h1 [id]="'mv-tech-title-' + tech.id" class="mv-tech__title">
+          {{ tech.name }}
+          <span class="mv-tech__abbr">({{ tech.abbrTitle }})</span>
+        </h1>
+        <p class="mv-tech__intro-text">{{ tech.intro }}</p>
+      </section>
+
+      <div class="mv-tech__badges" role="presentation">
+        <article class="mv-tech-badge" aria-labelledby="mv-tech-in-{{ tech.id }}">
+          <h2 id="mv-tech-in-{{ tech.id }}" class="mv-tech-badge__title">Intérieur</h2>
+          <p class="mv-tech-badge__text">{{ tech.interior }}</p>
+          <a href="#" class="mv-tech-badge__cta">Continuer</a>
+        </article>
+        <article class="mv-tech-badge" aria-labelledby="mv-tech-out-{{ tech.id }}">
+          <h2 id="mv-tech-out-{{ tech.id }}" class="mv-tech-badge__title">Extérieur</h2>
+          <p class="mv-tech-badge__text">{{ tech.exterior }}</p>
+          <a href="#" class="mv-tech-badge__cta">Continuer</a>
+        </article>
+      </div>
+    </main>
+  }
+</div>
